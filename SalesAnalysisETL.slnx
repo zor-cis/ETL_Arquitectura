@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/api/">
+    <Project Path="ConsoleApp3/Etl.csproj" Id="e44d4c5f-3898-431d-876f-f6838c90b9ef" />
+    <Project Path="SalesAnalysis.Api/SalesAnalysis.Api.csproj" />
+  </Folder>
+  <Folder Name="/data/">
+    <Project Path="SalesAnalysis.Data/SalesAnalysis.Data.csproj" />
+  </Folder>
+</Solution>
